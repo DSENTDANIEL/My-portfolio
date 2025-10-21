@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  --text: #e6eef6;
+  --accent: #00e0ff;
+  --bg: #02030a;
+  --radius: 18px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+  width: 100%;
+  text-align: center;
+  padding: 100px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+    url("images/profile.jpg") center/cover no-repeat;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 30px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.hero h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  color: var(--accent);
+  text-shadow: 0 0 10px var(--accent);
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #cfd8e3;
+}
+
+/* Social links */
+.socials {
+  margin-top: 30px;
+}
+
+.socials a {
+  color: var(--accent);
+  text-decoration: none;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 10px 20px;
+  margin: 5px;
+  transition: 0.3s ease;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.socials a:hover {
+  background-color: var(--accent);
+  color: #000;
+  box-shadow: 0 0 20px var(--accent);
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  text-align: center;
+  color: #7f8a96;
+  font-size: 0.9rem;
+}
